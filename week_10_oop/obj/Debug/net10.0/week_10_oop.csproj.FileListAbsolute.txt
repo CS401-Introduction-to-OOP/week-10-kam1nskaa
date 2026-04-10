@@ -1,0 +1,15 @@
+C:\Users\Молодець\RiderProjects\week_10_oop\week_10_oop\bin\Debug\net10.0\week_10_oop.exe
+C:\Users\Молодець\RiderProjects\week_10_oop\week_10_oop\bin\Debug\net10.0\week_10_oop.deps.json
+C:\Users\Молодець\RiderProjects\week_10_oop\week_10_oop\bin\Debug\net10.0\week_10_oop.runtimeconfig.json
+C:\Users\Молодець\RiderProjects\week_10_oop\week_10_oop\bin\Debug\net10.0\week_10_oop.dll
+C:\Users\Молодець\RiderProjects\week_10_oop\week_10_oop\bin\Debug\net10.0\week_10_oop.pdb
+C:\Users\Молодець\RiderProjects\week_10_oop\week_10_oop\obj\Debug\net10.0\week_10_oop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Молодець\RiderProjects\week_10_oop\week_10_oop\obj\Debug\net10.0\week_10_oop.AssemblyInfoInputs.cache
+C:\Users\Молодець\RiderProjects\week_10_oop\week_10_oop\obj\Debug\net10.0\week_10_oop.AssemblyInfo.cs
+C:\Users\Молодець\RiderProjects\week_10_oop\week_10_oop\obj\Debug\net10.0\week_10_oop.csproj.CoreCompileInputs.cache
+C:\Users\Молодець\RiderProjects\week_10_oop\week_10_oop\obj\Debug\net10.0\week_10_oop.sourcelink.json
+C:\Users\Молодець\RiderProjects\week_10_oop\week_10_oop\obj\Debug\net10.0\week_10_oop.dll
+C:\Users\Молодець\RiderProjects\week_10_oop\week_10_oop\obj\Debug\net10.0\refint\week_10_oop.dll
+C:\Users\Молодець\RiderProjects\week_10_oop\week_10_oop\obj\Debug\net10.0\week_10_oop.pdb
+C:\Users\Молодець\RiderProjects\week_10_oop\week_10_oop\obj\Debug\net10.0\week_10_oop.genruntimeconfig.cache
+C:\Users\Молодець\RiderProjects\week_10_oop\week_10_oop\obj\Debug\net10.0\ref\week_10_oop.dll

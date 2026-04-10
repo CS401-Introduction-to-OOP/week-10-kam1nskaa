@@ -5,17 +5,20 @@ public class Character
     public string Name { get; set; }
     public int Level { get; set; } = 1;
     private int _health = 100;
-
+    public Role CurrentRole { get; set; }
+    public Status CurrentStatus { get; set; }
     public int Health
     {
-        get;
+        get
+        {
+            return _health;
+        }
         set
         {
             _health = Math.Clamp(value, 0, 100); 
         }
 
     }
-
     private int _gold;
     public int Gold
     {
@@ -35,5 +38,11 @@ public class Character
         Poisoned,
         Dead,
         Injured
+    }
+    public Character(string name, Role role, Status status)
+    {
+        Name = name;
+        CurrentRole = role;
+        CurrentStatus = status;
     }
 }

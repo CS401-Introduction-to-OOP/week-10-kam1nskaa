@@ -4,6 +4,14 @@ public class Event
 {
     public int MoveNumber { get; set; }
     public string Description { get; set; }
+    public void Apply(Character character)
+    {
+        character.Health += HealthChange;
+        if (character.Health <= 0)
+        {
+            character.CurrentStatus = Character.Status.Dead; 
+        }
+    }
 
     public enum EventType
     {
