@@ -1,4 +1,6 @@
-﻿namespace week_10_oop;
+﻿using System.Collections;
+
+namespace week_10_oop;
 
 public class Party : IEnumerable<Character>
 {
@@ -9,12 +11,16 @@ public class Party : IEnumerable<Character>
         _characters.Add(character);
     }
 
-    public IEnumerable<Character> GetEnumerator()
+    public IEnumerator<Character> GetEnumerator()
     {
         foreach (var character in _characters)
         {
             yield return character;
         }
+    }
+    IEnumerator IEnumerable.GetEnumerator()
+    {
+        return GetEnumerator();
     }
     
     private readonly int _tolerableHealth = 60;
