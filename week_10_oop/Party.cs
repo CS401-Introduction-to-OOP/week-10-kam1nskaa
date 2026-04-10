@@ -9,7 +9,7 @@ public class Party : IEnumerable<Character>
         _characters.Add(character);
     }
 
-    public IEnumerable<Character> GetEnumerable()
+    public IEnumerable<Character> GetEnumerator()
     {
         foreach (var character in _characters)
         {

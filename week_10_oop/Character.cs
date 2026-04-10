@@ -25,7 +25,9 @@ public class Character
     public enum Role
     {
         Warrior,
-        
+        Wizard,
+        Archer,
+        Mage
     }
     public enum Status
     {
