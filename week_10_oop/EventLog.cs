@@ -1,4 +1,6 @@
-﻿namespace week_10_oop;
+﻿using System.Collections;
+
+namespace week_10_oop;
 
 public class EventLog : IEnumerable<Event>
 {
@@ -8,12 +10,16 @@ public class EventLog : IEnumerable<Event>
         _events.Add(e); 
     }
 
-    public IEnumerable<Event> GetEHronologicalEvents()
+    public IEnumerator<Event> GetEnumerator()
     {
         foreach (var e in _events)
         {
             yield return e;
         }
+    }
+    IEnumerator IEnumerable.GetEnumerator()
+    {
+        return GetEnumerator();
     }
 
     public IEnumerable<Event> GetEventsByType(Event.EventType type)
